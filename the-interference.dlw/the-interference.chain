@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1774
+slug  : the-interference
+seal  : 4bc3731bb5131d130face49d1dffc252fbb9babf3cc7657eee5d6b4040a5b7d7
+prev  : 5088592df52457aeef1aa90ef019988d59a8805dae7febe8130efb13a0700b22
+link  : 16169f11861745ac632086146282f9dafacd50fce6778d99f7c95b17e284f0d4
+head  : 16169f11861745ac632086146282f9dafacd50fce6778d99f7c95b17e284f0d4
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
